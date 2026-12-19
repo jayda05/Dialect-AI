@@ -222,3 +222,30 @@ These checks do not imply perfect answer accuracy.
 AI-assisted development and evaluation tools were used.
 Team members should review all experiments and results.
 External datasets, models and libraries must be credited.
+
+## Full Project Download
+
+The GitHub repository contains the source code, notebooks,
+evaluation results, research paper, project report and presentation.
+
+The complete project archive, including dataset and model weights,
+is available through Google Drive:
+
+[Download Full Project](https://drive.google.com/file/d/1hTJ9iHPcrKvlnYYmN5zugk6BA6ZITBN-/view?usp=sharing)
+
+Access is subject to the archive sharing permissions.
+
+## Live Demo
+
+Dialect AI provides an interactive Streamlit application
+for multilingual dialogue generation, model comparison,
+evaluation visualization and hybrid RAG assistance.
+
+To run the application locally, use the configured Python
+environment from the installation guide:
+
+    python -m streamlit run app.py
+
+A temporary external demonstration link can be provided
+by the project team during the presentation.
+
