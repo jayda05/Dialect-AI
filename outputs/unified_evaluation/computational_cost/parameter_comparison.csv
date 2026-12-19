@@ -1,0 +1,4 @@
+model,total_parameters,trainable_parameters_during_v2,v2_trainable_pct,weight_storage_mib
+seq2seq,27155328,27155328,100.0,103.59764957427979
+transformer_scratch,22709760,0,0.0,86.6948652267456
+pretrained_mt5,301555072,1376256,0.45638628820675253,1150.3882446289062

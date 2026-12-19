@@ -1,0 +1,29 @@
+{
+    "name": "Dialect AI",
+    "version": "2.0",
+    "project_title": "Multilingual Dialogue Generation",
+    "subtitle": "Multilingual Dialogue Research Platform",
+    "languages": [
+        "English",
+        "Arabic"
+    ],
+    "dataset": {
+        "train": 90668,
+        "dev": 16574,
+        "test": 16480,
+        "zero_shot": 2992,
+        "total": 126714
+    },
+    "countries": 13,
+    "training_countries": 11,
+    "zero_shot_countries": [
+        "LY",
+        "SD"
+    ],
+    "unique_dialect_options": 28,
+    "models": 3,
+    "evaluated_predictions": 175248,
+    "measured_benchmark_generations": 900,
+    "research_charts": 34,
+    "figure_files": 62
+}

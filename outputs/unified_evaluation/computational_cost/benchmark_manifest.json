@@ -1,0 +1,56 @@
+{
+    "benchmark_status": "completed",
+    "device_information": {
+        "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+        "cpu_threads": 8,
+        "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "pytorch_version": "2.5.1+cu121",
+        "cuda_version": "12.1",
+        "gpu_total_gib": 6.0
+    },
+    "benchmark_protocol": {
+        "dataset_split": "development",
+        "random_seed": 42,
+        "samples_per_model": 100,
+        "english_samples": 50,
+        "arabic_samples": 50,
+        "single_response_warmup": 5,
+        "batch_group_size": 8,
+        "batch_warmup_groups": 1,
+        "models_tested": 3,
+        "cpu_generations": 300,
+        "gpu_single_generations": 300,
+        "gpu_batch_generations": 300,
+        "total_measured_generations": 900,
+        "total_warmup_generations": 54
+    },
+    "reproducibility": {
+        "saved_prediction_checks": 300,
+        "saved_prediction_matches": 300,
+        "cpu_gpu_pairs": 300,
+        "cpu_gpu_matches": 299,
+        "cpu_gpu_consistency_percent": 99.66666666666667,
+        "batch_single_consistency_percent": {
+            "lstm": 100.0,
+            "transformer": 100.0,
+            "mt5": 100.0
+        }
+    },
+    "limitations": [
+        "The benchmark uses 100 balanced development samples.",
+        "The sample is balanced by language but not by country.",
+        "Models retain their own tokenizers and generation limits.",
+        "LSTM group inference is sequential, not true batching.",
+        "Single and grouped timings have slightly different measurement boundaries.",
+        "GPU memory refers to PyTorch allocated memory, not total system VRAM usage.",
+        "One LSTM prediction differs between CPU and GPU.",
+        "Prediction consistency does not measure semantic correctness.",
+        "Benchmark results are hardware-specific.",
+        "Timing measurements were collected in one benchmark run per configuration."
+    ],
+    "figures": {
+        "unique_charts": 10,
+        "png_files": 10,
+        "svg_files": 10
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "batch_inference": {
+        "english": "The Seq2Seq LSTM implementation uses sequential group inference. Scratch Transformer and mT5 + LoRA support true batched inference.",
+        "arabic": "نموذج Seq2Seq LSTM يعالج العينات بشكل متتابع، بينما يدعم Scratch Transformer وmT5 + LoRA المعالجة الحقيقية للدفعات.",
+        "source": "outputs/unified_evaluation/computational_cost/batch_benchmark_summary.csv",
+        "records": [
+            {
+                "model": "lstm",
+                "model_name": "Seq2Seq LSTM",
+                "execution_mode": "Sequential within batch",
+                "batch_size": 8,
+                "samples": 100,
+                "total_seconds": 5.7618821,
+                "batch_throughput": 17.3554401608,
+                "single_throughput": 27.273695489,
+                "throughput_speedup": 0.6363435482,
+                "peak_gpu_memory_mib": 127.6889648438,
+                "batch_single_consistency_percent": 100.0,
+                "empty_responses": 0
+            },
+            {
+                "model": "transformer",
+                "model_name": "Scratch Transformer",
+                "execution_mode": "True batched inference",
+                "batch_size": 8,
+                "samples": 100,
+                "total_seconds": 6.9635383,
+                "batch_throughput": 14.3605155442,
+                "single_throughput": 5.7486004573,
+                "throughput_speedup": 2.4980889959,
+                "peak_gpu_memory_mib": 122.6982421875,
+                "batch_single_consistency_percent": 100.0,
+                "empty_responses": 0
+            },
+            {
+                "model": "mt5",
+                "model_name": "mT5 + LoRA",
+                "execution_mode": "True batched inference",
+                "batch_size": 8,
+                "samples": 100,
+                "total_seconds": 22.9303373,
+                "batch_throughput": 4.3610348462,
+                "single_throughput": 1.5436498048,
+                "throughput_speedup": 2.8251452062,
+                "peak_gpu_memory_mib": 1245.9321289062,
+                "batch_single_consistency_percent": 100.0,
+                "empty_responses": 0
+            }
+        ]
+    },
+    "custom_transformer": {
+        "english": "The Scratch Transformer was implemented from scratch using PyTorch. It does not use nn.Transformer or nn.MultiheadAttention.",
+        "arabic": "تم بناء Scratch Transformer من الصفر باستخدام PyTorch، من دون استخدام nn.Transformer أو nn.MultiheadAttention.",
+        "source": "src/transformer_scratch.py"
+    }
+}

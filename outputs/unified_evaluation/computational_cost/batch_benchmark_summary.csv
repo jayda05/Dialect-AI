@@ -1,0 +1,4 @@
+﻿model,model_name,execution_mode,batch_size,samples,total_seconds,batch_throughput,single_throughput,throughput_speedup,peak_gpu_memory_mib,batch_single_consistency_percent,empty_responses
+lstm,Seq2Seq LSTM,Sequential within batch,8,100,5.761882100006915,17.355440160755805,27.273695488965284,0.6363435482286467,127.68896484375,100.0,0
+transformer,Scratch Transformer,True batched inference,8,100,6.963538300027722,14.360515544174131,5.74860045726833,2.498088995908073,122.6982421875,100.0,0
+mt5,mT5 + LoRA,True batched inference,8,100,22.930337299985695,4.36103484618442,1.543649804829543,2.8251452062120954,1245.93212890625,100.0,0
