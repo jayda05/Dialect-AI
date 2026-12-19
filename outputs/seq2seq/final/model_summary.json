@@ -1,0 +1,195 @@
+{
+    "model": {
+        "model_name": "Seq2Seq V2",
+        "architecture": "BiLSTM + Bahdanau Attention",
+        "epoch": 8,
+        "parameters": 27155328,
+        "vocab_size": 16000,
+        "embedding_dim": 256,
+        "hidden_dim": 256,
+        "attention_dim": 256,
+        "encoder_dim": 512,
+        "num_layers": 1,
+        "dropout": 0.2,
+        "max_context_length": 128,
+        "max_target_length": 96,
+        "pad_id": 0,
+        "unk_id": 1,
+        "bos_id": 2,
+        "eos_id": 3,
+        "decoding": "Improved Greedy",
+        "repetition_penalty": 1.2,
+        "no_repeat_ngram_size": 3,
+        "validation_loss": 4.464473585268696,
+        "validation_perplexity": 86.87528507068008
+    },
+    "training_improvement": {
+        "original_epoch": 5,
+        "selected_epoch": 8,
+        "last_trained_epoch": 10,
+        "original_validation_loss": 4.495449362044656,
+        "best_validation_loss": 4.464473585268696
+    },
+    "technical_improvements": [
+        "FP16 attention mask compatibility fix",
+        "Mixed precision training",
+        "Gradient accumulation",
+        "Token-weighted loss",
+        "Learning rate scheduling",
+        "Repetition penalty",
+        "No-repeat token trigrams",
+        "Best checkpoint selection"
+    ],
+    "limitations": [
+        "Arabic dialect generalization remains challenging",
+        "Speaker prediction errors remain",
+        "Automatic metrics do not fully measure coherence",
+        "Punctuation normalization requires unified evaluation"
+    ],
+    "validation_comparison": [
+        {
+            "Version": "V1",
+            "Language": "All",
+            "Samples": 1000,
+            "BLEU": 1.903715121485807,
+            "chrF++": 13.689976080952587,
+            "Speaker Accuracy (%)": 66.9,
+            "Repetition Rate (%)": 0.2,
+            "Empty Responses (%)": 0.0
+        },
+        {
+            "Version": "V1",
+            "Language": "English",
+            "Samples": 500,
+            "BLEU": 2.7861888255777214,
+            "chrF++": 16.64239751050557,
+            "Speaker Accuracy (%)": 68.8,
+            "Repetition Rate (%)": 0.0,
+            "Empty Responses (%)": 0.0
+        },
+        {
+            "Version": "V1",
+            "Language": "Arabic",
+            "Samples": 500,
+            "BLEU": 0.42743112666081895,
+            "chrF++": 9.460457584135323,
+            "Speaker Accuracy (%)": 65.0,
+            "Repetition Rate (%)": 0.4,
+            "Empty Responses (%)": 0.0
+        },
+        {
+            "Version": "V2",
+            "Language": "All",
+            "Samples": 1000,
+            "BLEU": 1.952734963424911,
+            "chrF++": 14.149122239754746,
+            "Speaker Accuracy (%)": 66.9,
+            "Repetition Rate (%)": 0.0,
+            "Empty Responses (%)": 0.0
+        },
+        {
+            "Version": "V2",
+            "Language": "English",
+            "Samples": 500,
+            "BLEU": 2.864827479919681,
+            "chrF++": 16.936077927153097,
+            "Speaker Accuracy (%)": 69.19999999999999,
+            "Repetition Rate (%)": 0.0,
+            "Empty Responses (%)": 0.0
+        },
+        {
+            "Version": "V2",
+            "Language": "Arabic",
+            "Samples": 500,
+            "BLEU": 0.3701965816156253,
+            "chrF++": 10.174730466855284,
+            "Speaker Accuracy (%)": 64.60000000000001,
+            "Repetition Rate (%)": 0.0,
+            "Empty Responses (%)": 0.0
+        }
+    ],
+    "final_results": [
+        {
+            "Split": "test",
+            "Language": "All",
+            "Samples": 16480,
+            "BLEU": 1.9862138452541038,
+            "chrF++": 14.074793215948242,
+            "Speaker Accuracy (%)": 67.42111650485437,
+            "Repetition Rate (%)": 0.07888349514563106,
+            "Empty Responses (%)": 0.0,
+            "Average Words": 10.828519417475729
+        },
+        {
+            "Split": "test",
+            "Language": "English",
+            "Samples": 8240,
+            "BLEU": 2.92322531173849,
+            "chrF++": 17.032443940842644,
+            "Speaker Accuracy (%)": 68.25242718446603,
+            "Repetition Rate (%)": 0.1092233009708738,
+            "Empty Responses (%)": 0.0,
+            "Average Words": 14.172815533980582
+        },
+        {
+            "Split": "test",
+            "Language": "Arabic",
+            "Samples": 8240,
+            "BLEU": 0.43963805889654,
+            "chrF++": 9.820432691040882,
+            "Speaker Accuracy (%)": 66.58980582524272,
+            "Repetition Rate (%)": 0.04854368932038835,
+            "Empty Responses (%)": 0.0,
+            "Average Words": 7.484223300970874
+        },
+        {
+            "Split": "zero_shot_test",
+            "Language": "All",
+            "Samples": 2992,
+            "BLEU": 2.0515484488294278,
+            "chrF++": 13.591232528346453,
+            "Speaker Accuracy (%)": 62.19919786096256,
+            "Repetition Rate (%)": 0.0,
+            "Empty Responses (%)": 0.0,
+            "Average Words": 10.302807486631016
+        },
+        {
+            "Split": "zero_shot_test",
+            "Language": "English",
+            "Samples": 1496,
+            "BLEU": 3.1367789035388016,
+            "chrF++": 17.306324973070357,
+            "Speaker Accuracy (%)": 63.63636363636363,
+            "Repetition Rate (%)": 0.0,
+            "Empty Responses (%)": 0.0,
+            "Average Words": 14.650401069518717
+        },
+        {
+            "Split": "zero_shot_test",
+            "Language": "Arabic",
+            "Samples": 1496,
+            "BLEU": 0.21305024484436133,
+            "chrF++": 7.875270132311282,
+            "Speaker Accuracy (%)": 60.7620320855615,
+            "Repetition Rate (%)": 0.0,
+            "Empty Responses (%)": 0.0,
+            "Average Words": 5.955213903743315
+        }
+    ],
+    "prediction_integrity": [
+        {
+            "Split": "test",
+            "Predictions": 16480,
+            "Missing": 0,
+            "Duplicate Keys": 0,
+            "Alignment": "Passed"
+        },
+        {
+            "Split": "zero_shot_test",
+            "Predictions": 2992,
+            "Missing": 0,
+            "Duplicate Keys": 0,
+            "Alignment": "Passed"
+        }
+    ]
+}

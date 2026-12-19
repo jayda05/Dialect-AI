@@ -1,0 +1,847 @@
+{
+    "final_config": {
+        "model_name": "Pretrained mT5",
+        "model_version": "V2",
+        "architecture": "MT5ForConditionalGeneration",
+        "base_model_path": "../original_model",
+        "adapter_path": "adapter",
+        "tokenizer_path": "tokenizer",
+        "training_method": "LoRA",
+        "best_epoch": 3,
+        "best_validation_loss": 3.4457205177290837,
+        "max_source_length": 192,
+        "max_target_length": 96,
+        "preprocessing": "original",
+        "train_countries": [
+            "EG",
+            "JO",
+            "LB",
+            "MA",
+            "MR",
+            "OM",
+            "PS",
+            "SA",
+            "SY",
+            "TN",
+            "YE"
+        ],
+        "decoding_strategy": "Blocked_Greedy",
+        "generation_settings": {
+            "num_beams": 1,
+            "do_sample": false,
+            "max_new_tokens": 96,
+            "repetition_penalty": 1.2,
+            "no_repeat_ngram_size": 3,
+            "bad_words_ids": [
+                [
+                    250000
+                ],
+                [
+                    250001
+                ],
+                [
+                    250002
+                ],
+                [
+                    250003
+                ],
+                [
+                    250004
+                ],
+                [
+                    250005
+                ],
+                [
+                    250006
+                ],
+                [
+                    250007
+                ],
+                [
+                    250008
+                ],
+                [
+                    250009
+                ],
+                [
+                    250010
+                ],
+                [
+                    250011
+                ],
+                [
+                    250012
+                ],
+                [
+                    250013
+                ],
+                [
+                    250014
+                ],
+                [
+                    250015
+                ],
+                [
+                    250016
+                ],
+                [
+                    250017
+                ],
+                [
+                    250018
+                ],
+                [
+                    250019
+                ],
+                [
+                    250020
+                ],
+                [
+                    250021
+                ],
+                [
+                    250022
+                ],
+                [
+                    250023
+                ],
+                [
+                    250024
+                ],
+                [
+                    250025
+                ],
+                [
+                    250026
+                ],
+                [
+                    250027
+                ],
+                [
+                    250028
+                ],
+                [
+                    250029
+                ],
+                [
+                    250030
+                ],
+                [
+                    250031
+                ],
+                [
+                    250032
+                ],
+                [
+                    250033
+                ],
+                [
+                    250034
+                ],
+                [
+                    250035
+                ],
+                [
+                    250036
+                ],
+                [
+                    250037
+                ],
+                [
+                    250038
+                ],
+                [
+                    250039
+                ],
+                [
+                    250040
+                ],
+                [
+                    250041
+                ],
+                [
+                    250042
+                ],
+                [
+                    250043
+                ],
+                [
+                    250044
+                ],
+                [
+                    250045
+                ],
+                [
+                    250046
+                ],
+                [
+                    250047
+                ],
+                [
+                    250048
+                ],
+                [
+                    250049
+                ],
+                [
+                    250050
+                ],
+                [
+                    250051
+                ],
+                [
+                    250052
+                ],
+                [
+                    250053
+                ],
+                [
+                    250054
+                ],
+                [
+                    250055
+                ],
+                [
+                    250056
+                ],
+                [
+                    250057
+                ],
+                [
+                    250058
+                ],
+                [
+                    250059
+                ],
+                [
+                    250060
+                ],
+                [
+                    250061
+                ],
+                [
+                    250062
+                ],
+                [
+                    250063
+                ],
+                [
+                    250064
+                ],
+                [
+                    250065
+                ],
+                [
+                    250066
+                ],
+                [
+                    250067
+                ],
+                [
+                    250068
+                ],
+                [
+                    250069
+                ],
+                [
+                    250070
+                ],
+                [
+                    250071
+                ],
+                [
+                    250072
+                ],
+                [
+                    250073
+                ],
+                [
+                    250074
+                ],
+                [
+                    250075
+                ],
+                [
+                    250076
+                ],
+                [
+                    250077
+                ],
+                [
+                    250078
+                ],
+                [
+                    250079
+                ],
+                [
+                    250080
+                ],
+                [
+                    250081
+                ],
+                [
+                    250082
+                ],
+                [
+                    250083
+                ],
+                [
+                    250084
+                ],
+                [
+                    250085
+                ],
+                [
+                    250086
+                ],
+                [
+                    250087
+                ],
+                [
+                    250088
+                ],
+                [
+                    250089
+                ],
+                [
+                    250090
+                ],
+                [
+                    250091
+                ],
+                [
+                    250092
+                ],
+                [
+                    250093
+                ],
+                [
+                    250094
+                ],
+                [
+                    250095
+                ],
+                [
+                    250096
+                ],
+                [
+                    250097
+                ],
+                [
+                    250098
+                ],
+                [
+                    250099
+                ]
+            ],
+            "use_cache": true
+        },
+        "seed": 42,
+        "inference_batch_size": 8,
+        "base_parameters": 300178816,
+        "trainable_parameters": 1376256
+    },
+    "training_summary": {
+        "model": "google/mt5-small",
+        "method": "LoRA Fine-tuning",
+        "base_parameters": 300178816,
+        "trainable_parameters": 1376256,
+        "training_samples": 90668,
+        "validation_samples": 16574,
+        "completed_epochs": 3,
+        "best_epoch": 3,
+        "best_validation_loss": 3.4457205177290837,
+        "optimizer_steps": 8502,
+        "total_session_minutes": 405.16413285666664,
+        "peak_vram_gb": 2.6157894134521484,
+        "training_config": {
+            "model": "google/mt5-small",
+            "method": "LoRA",
+            "starting_checkpoint": "D:\\NLP final project\\NLP_Final_Project_V2\\outputs\\pretrained_mt5\\original_model",
+            "training_samples": 90668,
+            "validation_samples": 16574,
+            "learning_rate": 0.0005,
+            "epochs": 3,
+            "patience": 2,
+            "batch_size": 4,
+            "gradient_accumulation": 8,
+            "effective_batch_size": 32,
+            "lora_rank": 16,
+            "lora_alpha": 32,
+            "lora_dropout": 0.05,
+            "weight_decay": 0.01,
+            "gradient_clipping": 1.0,
+            "precision": "float32",
+            "optimizer": "AdamW",
+            "scheduler": "ReduceLROnPlateau",
+            "seed": 42,
+            "max_source_length": 192,
+            "max_target_length": 96
+        },
+        "training_history": [
+            {
+                "epoch": 1,
+                "train_loss": 4.496651936189275,
+                "val_loss": 3.6071065946051433,
+                "val_perplexity": 36.859249625155314,
+                "learning_rate": 0.0005,
+                "next_learning_rate": 0.0005,
+                "session_minutes": 131.84070790666664,
+                "peak_vram_gb": 2.613962173461914
+            },
+            {
+                "epoch": 2,
+                "train_loss": 4.033120785546112,
+                "val_loss": 3.5060195675518253,
+                "val_perplexity": 33.31539383684385,
+                "learning_rate": 0.0005,
+                "next_learning_rate": 0.0005,
+                "session_minutes": 172.73356139166668,
+                "peak_vram_gb": 2.613962173461914
+            },
+            {
+                "epoch": 3,
+                "train_loss": 3.9177765204977617,
+                "val_loss": 3.4457205177290837,
+                "val_perplexity": 31.365874975901715,
+                "learning_rate": 0.0005,
+                "next_learning_rate": 0.0005,
+                "session_minutes": 100.5898635583333,
+                "peak_vram_gb": 2.6157894134521484
+            }
+        ],
+        "hyperparameter_results": [
+            {
+                "experiment": "EXP_03",
+                "learning_rate": 0.0005,
+                "epochs": 1,
+                "train_loss": 8.636072347734263,
+                "val_loss": 4.791493006209491,
+                "val_perplexity": 120.48111350033022,
+                "training_minutes": 2.311911993333342,
+                "peak_vram_gb": 2.6047439575195312
+            },
+            {
+                "experiment": "EXP_02",
+                "learning_rate": 0.0003,
+                "epochs": 1,
+                "train_loss": 9.468098467129469,
+                "val_loss": 5.524594142222841,
+                "val_perplexity": 250.78453450964662,
+                "training_minutes": 4.489011976666613,
+                "peak_vram_gb": 2.6047439575195312
+            },
+            {
+                "experiment": "EXP_01",
+                "learning_rate": 0.0001,
+                "epochs": 1,
+                "train_loss": 10.922564515467863,
+                "val_loss": 6.728689458213363,
+                "val_perplexity": 836.0508680750828,
+                "training_minutes": 2.2789755550002155,
+                "peak_vram_gb": 2.6047439575195312
+            }
+        ],
+        "limitations": [
+            "Original checkpoint training provenance unverified",
+            "Remaining speaker prediction errors",
+            "Remaining response relevance errors",
+            "Base model weights frozen during LoRA training"
+        ]
+    },
+    "validation_comparison": [
+        {
+            "strategy": "Greedy",
+            "language": "All",
+            "samples": 1000,
+            "BLEU": 1.1771298090846443,
+            "chrF++": 14.079134204457139,
+            "speaker_accuracy": 58.5,
+            "repetition_rate": 0.4,
+            "language_accuracy": 99.9,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "generation_seconds": 216.67899359999865
+        },
+        {
+            "strategy": "Greedy",
+            "language": "English",
+            "samples": 500,
+            "BLEU": 1.7134251360335417,
+            "chrF++": 16.579840942976187,
+            "speaker_accuracy": 59.8,
+            "repetition_rate": 0.8,
+            "language_accuracy": 100.0,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "generation_seconds": 216.67899359999865
+        },
+        {
+            "strategy": "Greedy",
+            "language": "Arabic",
+            "samples": 500,
+            "BLEU": 0.2871795775551212,
+            "chrF++": 10.554894220777252,
+            "speaker_accuracy": 57.199999999999996,
+            "repetition_rate": 0.0,
+            "language_accuracy": 99.8,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "generation_seconds": 216.67899359999865
+        },
+        {
+            "strategy": "Blocked_Greedy",
+            "language": "All",
+            "samples": 1000,
+            "BLEU": 1.179079184783198,
+            "chrF++": 14.951865525660587,
+            "speaker_accuracy": 58.5,
+            "repetition_rate": 0.3,
+            "language_accuracy": 99.9,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "generation_seconds": 352.0893565000006
+        },
+        {
+            "strategy": "Blocked_Greedy",
+            "language": "English",
+            "samples": 500,
+            "BLEU": 1.754274121226724,
+            "chrF++": 18.005960315938,
+            "speaker_accuracy": 59.8,
+            "repetition_rate": 0.6,
+            "language_accuracy": 100.0,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "generation_seconds": 352.0893565000006
+        },
+        {
+            "strategy": "Blocked_Greedy",
+            "language": "Arabic",
+            "samples": 500,
+            "BLEU": 0.2523092767331555,
+            "chrF++": 10.514223511976063,
+            "speaker_accuracy": 57.199999999999996,
+            "repetition_rate": 0.0,
+            "language_accuracy": 99.8,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "generation_seconds": 352.0893565000006
+        },
+        {
+            "strategy": "Blocked_Nucleus",
+            "language": "All",
+            "samples": 1000,
+            "BLEU": 1.0665909729442629,
+            "chrF++": 15.198868990867659,
+            "speaker_accuracy": 57.99999999999999,
+            "repetition_rate": 0.1,
+            "language_accuracy": 99.9,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "generation_seconds": 420.9794050000055
+        },
+        {
+            "strategy": "Blocked_Nucleus",
+            "language": "English",
+            "samples": 500,
+            "BLEU": 1.4861010376877384,
+            "chrF++": 17.973306580475192,
+            "speaker_accuracy": 60.0,
+            "repetition_rate": 0.2,
+            "language_accuracy": 100.0,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "generation_seconds": 420.9794050000055
+        },
+        {
+            "strategy": "Blocked_Nucleus",
+            "language": "Arabic",
+            "samples": 500,
+            "BLEU": 0.2143659685956508,
+            "chrF++": 11.206849944546583,
+            "speaker_accuracy": 56.00000000000001,
+            "repetition_rate": 0.0,
+            "language_accuracy": 99.8,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "generation_seconds": 420.9794050000055
+        }
+    ],
+    "before_after_comparison": [
+        {
+            "strategy": "Original_Beam",
+            "language": "All",
+            "samples": 100,
+            "BLEU_V1": 0.08451977646187346,
+            "chrF++_V1": 3.8029311555700245,
+            "sentinel_rate_V1": 65.0,
+            "empty_rate_V1": 22.0,
+            "generation_seconds_V1": 45.86451554298401,
+            "BLEU_V2": 3.3824009655182645,
+            "chrF++_V2": 17.678525892969066,
+            "sentinel_rate_V2": 0.0,
+            "empty_rate_V2": 0.0,
+            "generation_seconds_V2": 50.696258700001636,
+            "chrF_improvement": 13.875594737399041
+        },
+        {
+            "strategy": "Original_Beam",
+            "language": "English",
+            "samples": 50,
+            "BLEU_V1": 0.1889711970020561,
+            "chrF++_V1": 4.907584899957229,
+            "sentinel_rate_V1": 66.0,
+            "empty_rate_V1": 18.0,
+            "generation_seconds_V1": 45.89410710334778,
+            "BLEU_V2": 3.5916978203971186,
+            "chrF++_V2": 19.234932974615305,
+            "sentinel_rate_V2": 0.0,
+            "empty_rate_V2": 0.0,
+            "generation_seconds_V2": 50.696258700001636,
+            "chrF_improvement": 14.327348074658076
+        },
+        {
+            "strategy": "Original_Beam",
+            "language": "Arabic",
+            "samples": 50,
+            "BLEU_V1": 0.04316687003877724,
+            "chrF++_V1": 2.460654513029857,
+            "sentinel_rate_V1": 64.0,
+            "empty_rate_V1": 26.0,
+            "generation_seconds_V1": 45.91144847869873,
+            "BLEU_V2": 3.071841865649159,
+            "chrF++_V2": 15.551936062865437,
+            "sentinel_rate_V2": 0.0,
+            "empty_rate_V2": 0.0,
+            "generation_seconds_V2": 50.696258700001636,
+            "chrF_improvement": 13.09128154983558
+        },
+        {
+            "strategy": "Greedy",
+            "language": "All",
+            "samples": 100,
+            "BLEU_V1": 0.14058437703541227,
+            "chrF++_V1": 5.924495481139332,
+            "sentinel_rate_V1": 66.0,
+            "empty_rate_V1": 11.0,
+            "generation_seconds_V1": 31.55209255218506,
+            "BLEU_V2": 3.8587558493792073,
+            "chrF++_V2": 18.925522334648313,
+            "sentinel_rate_V2": 0.0,
+            "empty_rate_V2": 0.0,
+            "generation_seconds_V2": 38.12145550000423,
+            "chrF_improvement": 13.001026853508982
+        },
+        {
+            "strategy": "Greedy",
+            "language": "English",
+            "samples": 50,
+            "BLEU_V1": 0.3480645010429163,
+            "chrF++_V1": 7.2191063793146855,
+            "sentinel_rate_V1": 64.0,
+            "empty_rate_V1": 14.000000000000002,
+            "generation_seconds_V1": 31.573728561401367,
+            "BLEU_V2": 4.2474665091457915,
+            "chrF++_V2": 20.63078045686248,
+            "sentinel_rate_V2": 0.0,
+            "empty_rate_V2": 0.0,
+            "generation_seconds_V2": 38.12145550000423,
+            "chrF_improvement": 13.411674077547797
+        },
+        {
+            "strategy": "Greedy",
+            "language": "Arabic",
+            "samples": 50,
+            "BLEU_V1": 0.0708208163746017,
+            "chrF++_V1": 4.382448002612279,
+            "sentinel_rate_V1": 68.0,
+            "empty_rate_V1": 8.0,
+            "generation_seconds_V1": 31.603882789611816,
+            "BLEU_V2": 3.311555958438492,
+            "chrF++_V2": 16.615410075935028,
+            "sentinel_rate_V2": 0.0,
+            "empty_rate_V2": 0.0,
+            "generation_seconds_V2": 38.12145550000423,
+            "chrF_improvement": 12.23296207332275
+        },
+        {
+            "strategy": "Sentinel_Blocked_Greedy",
+            "language": "All",
+            "samples": 100,
+            "BLEU_V1": 0.21518205835636958,
+            "chrF++_V1": 5.298233408782503,
+            "sentinel_rate_V1": 0.0,
+            "empty_rate_V1": 14.000000000000002,
+            "generation_seconds_V1": 23.088079929351807,
+            "BLEU_V2": 3.8504911549968406,
+            "chrF++_V2": 19.885134246293436,
+            "sentinel_rate_V2": 0.0,
+            "empty_rate_V2": 0.0,
+            "generation_seconds_V2": 41.03307849999692,
+            "chrF_improvement": 14.586900837510933
+        },
+        {
+            "strategy": "Sentinel_Blocked_Greedy",
+            "language": "English",
+            "samples": 50,
+            "BLEU_V1": 0.2889090764054448,
+            "chrF++_V1": 5.941719117603557,
+            "sentinel_rate_V1": 0.0,
+            "empty_rate_V1": 14.000000000000002,
+            "generation_seconds_V1": 23.102126598358154,
+            "BLEU_V2": 4.319993726879728,
+            "chrF++_V2": 22.262526490213045,
+            "sentinel_rate_V2": 0.0,
+            "empty_rate_V2": 0.0,
+            "generation_seconds_V2": 41.03307849999692,
+            "chrF_improvement": 16.320807372609487
+        },
+        {
+            "strategy": "Sentinel_Blocked_Greedy",
+            "language": "Arabic",
+            "samples": 50,
+            "BLEU_V1": 0.17200617098045934,
+            "chrF++_V1": 4.431711307709267,
+            "sentinel_rate_V1": 0.0,
+            "empty_rate_V1": 14.000000000000002,
+            "generation_seconds_V1": 23.113173961639404,
+            "BLEU_V2": 3.182305722381452,
+            "chrF++_V2": 16.616379001277714,
+            "sentinel_rate_V2": 0.0,
+            "empty_rate_V2": 0.0,
+            "generation_seconds_V2": 41.03307849999692,
+            "chrF_improvement": 12.184667693568446
+        }
+    ],
+    "final_evaluation": [
+        {
+            "model": "pretrained_mt5",
+            "version": "V2",
+            "split": "test",
+            "language": "All",
+            "samples": 16480,
+            "BLEU": 1.257407155636128,
+            "chrF++": 14.575862646061477,
+            "speaker_accuracy": 57.06917475728155,
+            "repetition_rate": 0.30946601941747576,
+            "language_accuracy": 99.87257281553397,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "avg_words": 13.565958737864078
+        },
+        {
+            "model": "pretrained_mt5",
+            "version": "V2",
+            "split": "test",
+            "language": "English",
+            "samples": 8240,
+            "BLEU": 1.8652810788839933,
+            "chrF++": 17.43744058930352,
+            "speaker_accuracy": 57.9247572815534,
+            "repetition_rate": 0.6189320388349515,
+            "language_accuracy": 100.0,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "avg_words": 17.587742718446602
+        },
+        {
+            "model": "pretrained_mt5",
+            "version": "V2",
+            "split": "test",
+            "language": "Arabic",
+            "samples": 8240,
+            "BLEU": 0.19493603400264078,
+            "chrF++": 10.445781348705198,
+            "speaker_accuracy": 56.21359223300971,
+            "repetition_rate": 0.0,
+            "language_accuracy": 99.74514563106797,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "avg_words": 9.544174757281553
+        },
+        {
+            "model": "pretrained_mt5",
+            "version": "V2",
+            "split": "zero_shot_test",
+            "language": "All",
+            "samples": 2992,
+            "BLEU": 1.3665395495136694,
+            "chrF++": 14.806124772107168,
+            "speaker_accuracy": 55.44786096256684,
+            "repetition_rate": 0.30080213903743314,
+            "language_accuracy": 99.76604278074866,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "avg_words": 13.477272727272727
+        },
+        {
+            "model": "pretrained_mt5",
+            "version": "V2",
+            "split": "zero_shot_test",
+            "language": "English",
+            "samples": 1496,
+            "BLEU": 2.021612158372086,
+            "chrF++": 17.685678238835532,
+            "speaker_accuracy": 56.48395721925134,
+            "repetition_rate": 0.6016042780748663,
+            "language_accuracy": 100.0,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "avg_words": 17.76403743315508
+        },
+        {
+            "model": "pretrained_mt5",
+            "version": "V2",
+            "split": "zero_shot_test",
+            "language": "Arabic",
+            "samples": 1496,
+            "BLEU": 0.18163624870481307,
+            "chrF++": 10.45540889336745,
+            "speaker_accuracy": 54.41176470588235,
+            "repetition_rate": 0.0,
+            "language_accuracy": 99.53208556149733,
+            "sentinel_rate": 0.0,
+            "empty_rate": 0.0,
+            "avg_words": 9.190508021390375
+        }
+    ],
+    "prediction_integrity": [
+        {
+            "split": "test",
+            "expected_rows": 16480,
+            "actual_rows": 16480,
+            "duplicate_keys": 0,
+            "missing_predictions": 0,
+            "empty_predictions": 0,
+            "metadata_alignment": true,
+            "session_minutes": 38.66595007833336
+        },
+        {
+            "split": "zero_shot_test",
+            "expected_rows": 2992,
+            "actual_rows": 2992,
+            "duplicate_keys": 0,
+            "missing_predictions": 0,
+            "empty_predictions": 0,
+            "metadata_alignment": true,
+            "session_minutes": 6.5310244650000335
+        }
+    ],
+    "improvements": [
+        "LoRA fine-tuning on 90668 training samples",
+        "Three completed training epochs",
+        "Learning rate selected using experiments",
+        "Sentinel token blocking",
+        "Repetition penalty",
+        "Checkpoint and resume support",
+        "Complete test and zero-shot predictions"
+    ],
+    "limitations": [
+        "Original checkpoint provenance unverified",
+        "Speaker prediction errors remain",
+        "Response relevance errors remain",
+        "Perplexity is tokenizer-dependent",
+        "Original base model required to load adapter"
+    ]
+}

@@ -1,0 +1,108 @@
+{
+    "model": "google/mt5-small",
+    "method": "LoRA Fine-tuning",
+    "base_parameters": 300178816,
+    "trainable_parameters": 1376256,
+    "training_samples": 90668,
+    "validation_samples": 16574,
+    "completed_epochs": 3,
+    "best_epoch": 3,
+    "best_validation_loss": 3.4457205177290837,
+    "optimizer_steps": 8502,
+    "total_session_minutes": 405.16413285666664,
+    "peak_vram_gb": 2.6157894134521484,
+    "training_config": {
+        "model": "google/mt5-small",
+        "method": "LoRA",
+        "starting_checkpoint": "D:\\NLP final project\\NLP_Final_Project_V2\\outputs\\pretrained_mt5\\original_model",
+        "training_samples": 90668,
+        "validation_samples": 16574,
+        "learning_rate": 0.0005,
+        "epochs": 3,
+        "patience": 2,
+        "batch_size": 4,
+        "gradient_accumulation": 8,
+        "effective_batch_size": 32,
+        "lora_rank": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.05,
+        "weight_decay": 0.01,
+        "gradient_clipping": 1.0,
+        "precision": "float32",
+        "optimizer": "AdamW",
+        "scheduler": "ReduceLROnPlateau",
+        "seed": 42,
+        "max_source_length": 192,
+        "max_target_length": 96
+    },
+    "training_history": [
+        {
+            "epoch": 1,
+            "train_loss": 4.496651936189275,
+            "val_loss": 3.6071065946051433,
+            "val_perplexity": 36.859249625155314,
+            "learning_rate": 0.0005,
+            "next_learning_rate": 0.0005,
+            "session_minutes": 131.84070790666664,
+            "peak_vram_gb": 2.613962173461914
+        },
+        {
+            "epoch": 2,
+            "train_loss": 4.033120785546112,
+            "val_loss": 3.5060195675518253,
+            "val_perplexity": 33.31539383684385,
+            "learning_rate": 0.0005,
+            "next_learning_rate": 0.0005,
+            "session_minutes": 172.73356139166668,
+            "peak_vram_gb": 2.613962173461914
+        },
+        {
+            "epoch": 3,
+            "train_loss": 3.9177765204977617,
+            "val_loss": 3.4457205177290837,
+            "val_perplexity": 31.365874975901715,
+            "learning_rate": 0.0005,
+            "next_learning_rate": 0.0005,
+            "session_minutes": 100.5898635583333,
+            "peak_vram_gb": 2.6157894134521484
+        }
+    ],
+    "hyperparameter_results": [
+        {
+            "experiment": "EXP_03",
+            "learning_rate": 0.0005,
+            "epochs": 1,
+            "train_loss": 8.636072347734263,
+            "val_loss": 4.791493006209491,
+            "val_perplexity": 120.48111350033022,
+            "training_minutes": 2.311911993333342,
+            "peak_vram_gb": 2.6047439575195312
+        },
+        {
+            "experiment": "EXP_02",
+            "learning_rate": 0.0003,
+            "epochs": 1,
+            "train_loss": 9.468098467129469,
+            "val_loss": 5.524594142222841,
+            "val_perplexity": 250.78453450964662,
+            "training_minutes": 4.489011976666613,
+            "peak_vram_gb": 2.6047439575195312
+        },
+        {
+            "experiment": "EXP_01",
+            "learning_rate": 0.0001,
+            "epochs": 1,
+            "train_loss": 10.922564515467863,
+            "val_loss": 6.728689458213363,
+            "val_perplexity": 836.0508680750828,
+            "training_minutes": 2.2789755550002155,
+            "peak_vram_gb": 2.6047439575195312
+        }
+    ],
+    "limitations": [
+        "Original checkpoint training provenance unverified",
+        "Remaining speaker prediction errors",
+        "Remaining response relevance errors",
+        "Base model weights frozen during LoRA training"
+    ]
+}

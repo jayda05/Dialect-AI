@@ -1,0 +1,49 @@
+{
+    "model_name": "Scratch Transformer V2",
+    "model_version": "V2",
+    "architecture": "Custom Encoder-Decoder Transformer",
+    "parameters": 22709760,
+    "epoch": 25,
+    "architecture_config": {
+        "vocab_size": 16000,
+        "d_model": 384,
+        "n_heads": 6,
+        "n_encoder_layers": 4,
+        "n_decoder_layers": 4,
+        "d_ff": 1536,
+        "dropout": 0.1,
+        "max_len": 256,
+        "pad_id": 0,
+        "bos_id": 1,
+        "eos_id": 2,
+        "norm_first": true,
+        "tie_embeddings": true
+    },
+    "tokenizer": {
+        "type": "SentencePiece Unigram",
+        "vocab_size": 16000,
+        "pad_id": 0,
+        "bos_id": 1,
+        "eos_id": 2,
+        "unk_id": 3
+    },
+    "generation_config": {
+        "strategy": "greedy",
+        "repetition_penalty": 1.2,
+        "no_repeat_ngram_size": 3,
+        "max_src_len": 192,
+        "max_new_tokens": 96,
+        "batch_size": 8
+    },
+    "training_settings": {
+        "lr": 0.0005,
+        "warmup": 4000,
+        "label_smoothing": 0.0,
+        "weight_decay": 0.01,
+        "patience": 3
+    },
+    "additional_training": false,
+    "validation_loss": 4.163978670359985,
+    "validation_perplexity": 64.3269498613139,
+    "selection_reason": "Improved Greedy provides a better balance between BLEU, repetition, speaker accuracy, language consistency and inference speed."
+}

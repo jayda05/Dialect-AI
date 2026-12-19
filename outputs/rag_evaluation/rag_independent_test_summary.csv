@@ -1,0 +1,4 @@
+﻿language,questions,in_scope_questions,out_of_scope_questions,hit_at_1,hit_at_3,hit_at_5,mrr_at_5,in_scope_acceptance_percent,out_of_scope_rejection_percent,scope_accuracy_percent,average_latency_ms
+All,50,40,10,85.0,92.5,92.5,0.8833333333333332,100.0,90.0,98.0,4.233799999346957
+English,25,20,5,85.0,95.0,95.0,0.8916666666666668,100.0,100.0,100.0,4.097183999256231
+Arabic,25,20,5,85.0,90.0,90.0,0.875,100.0,80.0,96.0,4.370415999437682

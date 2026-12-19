@@ -1,0 +1,430 @@
+{
+    "model": {
+        "model_name": "Scratch Transformer V2",
+        "model_version": "V2",
+        "architecture": "Custom Encoder-Decoder Transformer",
+        "parameters": 22709760,
+        "epoch": 25,
+        "architecture_config": {
+            "vocab_size": 16000,
+            "d_model": 384,
+            "n_heads": 6,
+            "n_encoder_layers": 4,
+            "n_decoder_layers": 4,
+            "d_ff": 1536,
+            "dropout": 0.1,
+            "max_len": 256,
+            "pad_id": 0,
+            "bos_id": 1,
+            "eos_id": 2,
+            "norm_first": true,
+            "tie_embeddings": true
+        },
+        "tokenizer": {
+            "type": "SentencePiece Unigram",
+            "vocab_size": 16000,
+            "pad_id": 0,
+            "bos_id": 1,
+            "eos_id": 2,
+            "unk_id": 3
+        },
+        "generation_config": {
+            "strategy": "greedy",
+            "repetition_penalty": 1.2,
+            "no_repeat_ngram_size": 3,
+            "max_src_len": 192,
+            "max_new_tokens": 96,
+            "batch_size": 8
+        },
+        "training_settings": {
+            "lr": 0.0005,
+            "warmup": 4000,
+            "label_smoothing": 0.0,
+            "weight_decay": 0.01,
+            "patience": 3
+        },
+        "additional_training": false,
+        "validation_loss": 4.163978670359985,
+        "validation_perplexity": 64.3269498613139,
+        "selection_reason": "Improved Greedy provides a better balance between BLEU, repetition, speaker accuracy, language consistency and inference speed."
+    },
+    "original_training_summary": {
+        "model": "transformer_scratch",
+        "parameters": 22709760,
+        "config": {
+            "vocab_size": 16000,
+            "d_model": 384,
+            "n_heads": 6,
+            "n_encoder_layers": 4,
+            "n_decoder_layers": 4,
+            "d_ff": 1536,
+            "dropout": 0.1,
+            "max_len": 256,
+            "pad_id": 0,
+            "bos_id": 1,
+            "eos_id": 2,
+            "norm_first": true,
+            "tie_embeddings": true
+        },
+        "train_settings": {
+            "lr": 0.0005,
+            "warmup": 4000,
+            "label_smoothing": 0.0,
+            "weight_decay": 0.01,
+            "patience": 3
+        },
+        "batch_size": 8,
+        "epochs_run": 25,
+        "best_epoch": 25,
+        "train_minutes": 345.1,
+        "best_val_ce": 4.163978670359985,
+        "test_perplexity": 63.376465980896086,
+        "zero_shot_perplexity": 82.22257930843588,
+        "decoding": "nucleus_p0.9",
+        "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "smoke_test": false
+    },
+    "hyperparameter_experiments": [
+        {
+            "experiment": "no_label_smoothing",
+            "params (M)": 22.70976,
+            "best val CE": 4.95180996114379,
+            "best val PPL": 141.43071650194767,
+            "final train loss": 4.896426283931345,
+            "minutes": 18.303312516212465
+        },
+        {
+            "experiment": "deeper",
+            "params (M)": 30.991872,
+            "best val CE": 4.957240388518619,
+            "best val PPL": 142.20083487990664,
+            "final train loss": 5.538299351713498,
+            "minutes": 24.988582134246826
+        },
+        {
+            "experiment": "baseline",
+            "params (M)": 22.70976,
+            "best val CE": 5.004882721757003,
+            "best val PPL": 149.13959130347155,
+            "final train loss": 5.585177865960894,
+            "minutes": 25.82982589006424
+        },
+        {
+            "experiment": "smaller",
+            "params (M)": 11.469824,
+            "best val CE": 5.021356513406633,
+            "best val PPL": 151.61683462871454,
+            "final train loss": 5.639164914171885,
+            "minutes": 21.12506846189499
+        },
+        {
+            "experiment": "lr_1e-3",
+            "params (M)": 22.70976,
+            "best val CE": 5.029921353536482,
+            "best val PPL": 152.92098552796432,
+            "final train loss": 5.601032263311427,
+            "minutes": 18.17717562119166
+        },
+        {
+            "experiment": "dropout_0.3",
+            "params (M)": 22.70976,
+            "best val CE": 5.159631059336749,
+            "best val PPL": 174.10021110727763,
+            "final train loss": 5.838117862729752,
+            "minutes": 17.720884096622466
+        },
+        {
+            "experiment": "post_ln",
+            "params (M)": 22.708224,
+            "best val CE": 5.524799234781388,
+            "best val PPL": 250.8359738262034,
+            "final train loss": 6.153632069786172,
+            "minutes": 50.09477622509003
+        }
+    ],
+    "decoding_experiments": [
+        {
+            "Strategy": "Original Greedy",
+            "Samples": 100,
+            "BLEU": 1.9799774440705171,
+            "chrF++": 12.929553716150362,
+            "Speaker Accuracy (%)": 56.99999999999999,
+            "Repetition (%)": 16.0,
+            "Language Accuracy (%)": 100.0,
+            "Empty (%)": 0.0,
+            "Time (seconds)": 67.4377703666687
+        },
+        {
+            "Strategy": "Improved Greedy",
+            "Samples": 100,
+            "BLEU": 2.515784650887786,
+            "chrF++": 13.970241203428408,
+            "Speaker Accuracy (%)": 56.99999999999999,
+            "Repetition (%)": 0.0,
+            "Language Accuracy (%)": 100.0,
+            "Empty (%)": 0.0,
+            "Time (seconds)": 61.787606954574585
+        },
+        {
+            "Strategy": "Beam Search",
+            "Samples": 100,
+            "BLEU": 2.3884973708786292,
+            "chrF++": 12.476986944647873,
+            "Speaker Accuracy (%)": 53.0,
+            "Repetition (%)": 0.0,
+            "Language Accuracy (%)": 98.0,
+            "Empty (%)": 0.0,
+            "Time (seconds)": 196.19536590576172
+        },
+        {
+            "Strategy": "Nucleus Sampling",
+            "Samples": 100,
+            "BLEU": 2.0120961705190337,
+            "chrF++": 13.762972651207853,
+            "Speaker Accuracy (%)": 56.00000000000001,
+            "Repetition (%)": 2.0,
+            "Language Accuracy (%)": 97.0,
+            "Empty (%)": 0.0,
+            "Time (seconds)": 84.67754435539246
+        },
+        {
+            "Strategy": "Conservative Nucleus",
+            "Samples": 100,
+            "BLEU": 2.5531070860624228,
+            "chrF++": 14.619894499754269,
+            "Speaker Accuracy (%)": 54.0,
+            "Repetition (%)": 0.0,
+            "Language Accuracy (%)": 98.0,
+            "Empty (%)": 0.0,
+            "Time (seconds)": 30.56506323814392
+        },
+        {
+            "Strategy": "Balanced Nucleus",
+            "Samples": 100,
+            "BLEU": 1.4711096772209205,
+            "chrF++": 14.095057459950421,
+            "Speaker Accuracy (%)": 56.99999999999999,
+            "Repetition (%)": 0.0,
+            "Language Accuracy (%)": 97.0,
+            "Empty (%)": 1.0,
+            "Time (seconds)": 26.96834421157837
+        }
+    ],
+    "large_validation_comparison": [
+        {
+            "Strategy": "Nucleus Sampling",
+            "Language": "All",
+            "Samples": 1000,
+            "BLEU": 2.168825899426988,
+            "chrF++": 14.254433990743268,
+            "Speaker Accuracy (%)": 60.9,
+            "Repetition (%)": 1.7999999999999998,
+            "Language Accuracy (%)": 98.1,
+            "Empty (%)": 0.1,
+            "Total Strategy Time (s)": 71.28415584564209
+        },
+        {
+            "Strategy": "Nucleus Sampling",
+            "Language": "English",
+            "Samples": 500,
+            "BLEU": 3.186387535136763,
+            "chrF++": 17.312433132538768,
+            "Speaker Accuracy (%)": 62.4,
+            "Repetition (%)": 3.4000000000000004,
+            "Language Accuracy (%)": 100.0,
+            "Empty (%)": 0.0,
+            "Total Strategy Time (s)": 71.28415584564209
+        },
+        {
+            "Strategy": "Nucleus Sampling",
+            "Language": "Arabic",
+            "Samples": 500,
+            "BLEU": 0.46574383714624795,
+            "chrF++": 9.954884452411182,
+            "Speaker Accuracy (%)": 59.4,
+            "Repetition (%)": 0.2,
+            "Language Accuracy (%)": 96.2,
+            "Empty (%)": 0.2,
+            "Total Strategy Time (s)": 71.28415584564209
+        },
+        {
+            "Strategy": "Improved Greedy",
+            "Language": "All",
+            "Samples": 1000,
+            "BLEU": 2.4070502777054226,
+            "chrF++": 14.405652911282612,
+            "Speaker Accuracy (%)": 64.9,
+            "Repetition (%)": 0.4,
+            "Language Accuracy (%)": 99.4,
+            "Empty (%)": 0.0,
+            "Total Strategy Time (s)": 67.63042783737183
+        },
+        {
+            "Strategy": "Improved Greedy",
+            "Language": "English",
+            "Samples": 500,
+            "BLEU": 3.543143088870588,
+            "chrF++": 17.80046076493491,
+            "Speaker Accuracy (%)": 66.2,
+            "Repetition (%)": 0.8,
+            "Language Accuracy (%)": 100.0,
+            "Empty (%)": 0.0,
+            "Total Strategy Time (s)": 67.63042783737183
+        },
+        {
+            "Strategy": "Improved Greedy",
+            "Language": "Arabic",
+            "Samples": 500,
+            "BLEU": 0.6203191081570509,
+            "chrF++": 9.462299176121098,
+            "Speaker Accuracy (%)": 63.6,
+            "Repetition (%)": 0.0,
+            "Language Accuracy (%)": 98.8,
+            "Empty (%)": 0.0,
+            "Total Strategy Time (s)": 67.63042783737183
+        },
+        {
+            "Strategy": "Conservative Nucleus",
+            "Language": "All",
+            "Samples": 1000,
+            "BLEU": 2.041032130214205,
+            "chrF++": 14.421959382702667,
+            "Speaker Accuracy (%)": 63.3,
+            "Repetition (%)": 1.0,
+            "Language Accuracy (%)": 99.2,
+            "Empty (%)": 0.0,
+            "Total Strategy Time (s)": 116.03653073310852
+        },
+        {
+            "Strategy": "Conservative Nucleus",
+            "Language": "English",
+            "Samples": 500,
+            "BLEU": 3.0259637585828205,
+            "chrF++": 17.564167975592788,
+            "Speaker Accuracy (%)": 64.60000000000001,
+            "Repetition (%)": 1.7999999999999998,
+            "Language Accuracy (%)": 100.0,
+            "Empty (%)": 0.0,
+            "Total Strategy Time (s)": 116.03653073310852
+        },
+        {
+            "Strategy": "Conservative Nucleus",
+            "Language": "Arabic",
+            "Samples": 500,
+            "BLEU": 0.3286818962099966,
+            "chrF++": 9.92799831143001,
+            "Speaker Accuracy (%)": 62.0,
+            "Repetition (%)": 0.2,
+            "Language Accuracy (%)": 98.4,
+            "Empty (%)": 0.0,
+            "Total Strategy Time (s)": 116.03653073310852
+        }
+    ],
+    "final_evaluation": [
+        {
+            "Split": "test",
+            "Language": "All",
+            "Samples": 16480,
+            "BLEU": 2.2411589772619296,
+            "chrF++": 14.146983582922305,
+            "Speaker Accuracy (%)": 64.92718446601941,
+            "Repetition Rate (%)": 0.33980582524271846,
+            "Language Accuracy (%)": 99.29611650485437,
+            "Empty Responses (%)": 0.0,
+            "Average Words": 11.277245145631069
+        },
+        {
+            "Split": "test",
+            "Language": "English",
+            "Samples": 8240,
+            "BLEU": 3.3229502393687373,
+            "chrF++": 17.49823884326877,
+            "Speaker Accuracy (%)": 65.94660194174757,
+            "Repetition Rate (%)": 0.6674757281553397,
+            "Language Accuracy (%)": 100.0,
+            "Empty Responses (%)": 0.0,
+            "Average Words": 15.271844660194175
+        },
+        {
+            "Split": "test",
+            "Language": "Arabic",
+            "Samples": 8240,
+            "BLEU": 0.48731132408630584,
+            "chrF++": 9.247675321417349,
+            "Speaker Accuracy (%)": 63.90776699029126,
+            "Repetition Rate (%)": 0.012135922330097087,
+            "Language Accuracy (%)": 98.59223300970874,
+            "Empty Responses (%)": 0.0,
+            "Average Words": 7.282645631067961
+        },
+        {
+            "Split": "zero_shot_test",
+            "Language": "All",
+            "Samples": 2992,
+            "BLEU": 2.3919700966235165,
+            "chrF++": 14.161660640688286,
+            "Speaker Accuracy (%)": 55.915775401069524,
+            "Repetition Rate (%)": 0.267379679144385,
+            "Language Accuracy (%)": 99.29812834224599,
+            "Empty Responses (%)": 0.0,
+            "Average Words": 11.938502673796792
+        },
+        {
+            "Split": "zero_shot_test",
+            "Language": "English",
+            "Samples": 1496,
+            "BLEU": 3.6325833204083153,
+            "chrF++": 17.624065038303026,
+            "Speaker Accuracy (%)": 63.034759358288774,
+            "Repetition Rate (%)": 0.53475935828877,
+            "Language Accuracy (%)": 100.0,
+            "Empty Responses (%)": 0.0,
+            "Average Words": 15.672459893048128
+        },
+        {
+            "Split": "zero_shot_test",
+            "Language": "Arabic",
+            "Samples": 1496,
+            "BLEU": 0.24853174163641234,
+            "chrF++": 8.91369522176496,
+            "Speaker Accuracy (%)": 48.79679144385027,
+            "Repetition Rate (%)": 0.0,
+            "Language Accuracy (%)": 98.59625668449198,
+            "Empty Responses (%)": 0.0,
+            "Average Words": 8.204545454545455
+        }
+    ],
+    "prediction_integrity": [
+        {
+            "Split": "test",
+            "Predictions": 16480,
+            "Missing": 0,
+            "Duplicate Keys": 0,
+            "Alignment": "Passed"
+        },
+        {
+            "Split": "zero_shot_test",
+            "Predictions": 2992,
+            "Missing": 0,
+            "Duplicate Keys": 0,
+            "Alignment": "Passed"
+        }
+    ],
+    "technical_improvements": [
+        "Preserved original trained weights",
+        "Verified custom Transformer implementation",
+        "Verified shared parameter count",
+        "Compared six decoding strategies",
+        "Selected decoding using validation data",
+        "Added repetition penalty",
+        "Blocked repeated token trigrams",
+        "Optimized batched GPU inference"
+    ],
+    "limitations": [
+        "Arabic generation remains challenging",
+        "Speaker accuracy decreases on unseen dialects",
+        "Automatic metrics do not fully measure relevance",
+        "Punctuation normalization requires unified evaluation",
+        "Language accuracy measures dominant script only"
+    ]
+}
